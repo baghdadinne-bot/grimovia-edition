@@ -1,0 +1,14 @@
+{
+ "titre": "Tu étais tout, sauf à moi",
+ "sous_titre": "",
+ "couverture": "/images/tu.jpg",
+ "resume": "",
+ "categorie": "contenu/categories/romans.json",
+ "isbn": "",
+ "kindle": "https://www.amazon.fr/dp/B0HB16GFPJ",
+ "broche": "",
+ "liens_verifies": false,
+ "visible": true,
+ "avant": false,
+ "ordre": 6
+}

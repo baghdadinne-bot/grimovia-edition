@@ -1,0 +1,14 @@
+{
+ "titre": "Et si Sylvain Durif avait raison ?",
+ "sous_titre": "Et si nous avions tort de rire ?",
+ "couverture": "/images/durif.jpg",
+ "resume": "",
+ "categorie": "contenu/categories/essais.json",
+ "isbn": "",
+ "kindle": "https://www.amazon.fr/dp/B0HX2DX7TX",
+ "broche": "https://www.amazon.fr/dp/B0HX8G3QLG",
+ "liens_verifies": false,
+ "visible": true,
+ "avant": false,
+ "ordre": 4
+}

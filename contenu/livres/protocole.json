@@ -1,0 +1,14 @@
+{
+ "titre": "Le Protocole",
+ "sous_titre": "À genoux, elle n’a jamais été aussi libre",
+ "couverture": "/images/protocole.jpg",
+ "resume": "",
+ "categorie": "contenu/categories/romans.json",
+ "isbn": "",
+ "kindle": "https://www.amazon.fr/dp/B0HVKKBFQX",
+ "broche": "",
+ "liens_verifies": false,
+ "visible": true,
+ "avant": true,
+ "ordre": 2
+}

@@ -1,0 +1,14 @@
+{
+ "titre": "Christmas Magic",
+ "sous_titre": "My Christmas Coloring Book",
+ "couverture": "/images/christmas.jpg",
+ "resume": "",
+ "categorie": "contenu/categories/jeunesse.json",
+ "isbn": "",
+ "kindle": "",
+ "broche": "https://www.amazon.fr/dp/B0HVXBRZD7",
+ "liens_verifies": false,
+ "visible": true,
+ "avant": false,
+ "ordre": 10
+}

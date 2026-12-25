@@ -1,0 +1,14 @@
+{
+ "titre": "Les Maîtres de l’ombre",
+ "sous_titre": "Pouvoir, manipulation, complots et domination des peuples",
+ "couverture": "/images/maitres.jpg",
+ "resume": "",
+ "categorie": "contenu/categories/essais.json",
+ "isbn": "",
+ "kindle": "https://www.amazon.fr/dp/B0HN2ZFFXN",
+ "broche": "",
+ "liens_verifies": false,
+ "visible": true,
+ "avant": true,
+ "ordre": 1
+}
