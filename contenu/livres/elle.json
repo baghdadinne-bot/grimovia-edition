@@ -1,14 +1,11 @@
 {
- "titre": "Elle sait que tu mens",
- "sous_titre": "",
- "couverture": "/images/elle.jpg",
- "resume": "",
- "categorie": "contenu/categories/romans.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HTKDQ64N",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 5
+  "titre": "Elle sait que tu mens",
+  "couverture": "/images/elle.jpg",
+  "resume": "Le premier mensonge de Nora Lambert tient en quatre mots : « Je suis infirmière diplômée. »\n\nDepuis la nuit du 12 mars, sa carte professionnelle est suspendue. Alors, lorsqu’un homme charmant lui propose 4 500 euros par mois pour veiller sur sa mère, dans une demeure isolée au bord d’une falaise bretonne, Nora accepte.\n\nMais à Ker Vernay, la porte de sa chambre ne se verrouille que de l’extérieur. Et sous son matelas, un bracelet gravé d’un prénom : Léa. « Si tu lis ceci, ne reste pas. »\n\nUn thriller psychologique oppressant, où chaque secret a un prix et où la vérité pourrait être bien plus terrible que le mensonge.",
+  "categorie": "contenu/categories/romans.json",
+  "kindle": "https://www.amazon.fr/dp/B0HTKDQ64N",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 5
 }
