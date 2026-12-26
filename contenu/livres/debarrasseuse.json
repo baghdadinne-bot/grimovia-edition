@@ -1,14 +1,11 @@
 {
- "titre": "La Débarrasseuse",
- "sous_titre": "",
- "couverture": "/images/debarrasseuse.jpg",
- "resume": "",
- "categorie": "contenu/categories/romans.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HV9C57MS",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 8
+  "titre": "La Débarrasseuse",
+  "couverture": "/images/debarrasseuse.jpg",
+  "resume": "Règle n°1 : ne rien garder. Règle n°2 : ne rien lire. Règle n°3 : ne jamais poser de questions.\n\nMathilde Garrel vide les maisons des morts. Elle les rend propres, silencieuses, sans trace. Quand sa mentor disparue lui lègue sa maison de Bouchemaine, avec neuf jours pour la vider elle-même, elle la trouve déjà vide, jusqu’à la dernière cuillère.\n\nIl ne reste qu’une chaise, une lettre et une mitaine rouge d’enfant dans les cendres d’un poêle. « Trouve Noé avant eux. »\n\nUn thriller psychologique domestique au suspense implacable, où chaque pièce raconte ce qu’on a voulu cacher.",
+  "categorie": "contenu/categories/romans.json",
+  "kindle": "https://www.amazon.fr/dp/B0HV9C57MS",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 8
 }
