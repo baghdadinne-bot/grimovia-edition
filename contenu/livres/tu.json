@@ -1,14 +1,11 @@
 {
- "titre": "Tu étais tout, sauf à moi",
- "sous_titre": "",
- "couverture": "/images/tu.jpg",
- "resume": "",
- "categorie": "contenu/categories/romans.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HB16GFPJ",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 6
+  "titre": "Tu étais tout, sauf à moi",
+  "couverture": "/images/tu.jpg",
+  "resume": "Et si le plus grand mensonge de votre vie était celui auquel vous aviez cru les yeux fermés ?\n\nIl existe des vérités qui ne demandent qu’un instant pour faire voler en éclats des années de certitudes. Des promesses qui semblaient sincères. Des souvenirs que l’on croyait intacts.\n\nJusqu’où peut-on se tromper sur ce que l’on croit connaître ? Et comment distinguer ce qui était réel d’une illusion soigneusement entretenue ?\n\nUn roman intense sur les illusions de l’amour, les secrets, la confiance et ces vérités qui arrivent parfois beaucoup trop tard.",
+  "categorie": "contenu/categories/romans.json",
+  "kindle": "https://www.amazon.fr/dp/B0HB16GFPJ",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 6
 }
