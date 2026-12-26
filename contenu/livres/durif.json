@@ -1,14 +1,13 @@
 {
- "titre": "Et si Sylvain Durif avait raison ?",
- "sous_titre": "Et si nous avions tort de rire ?",
- "couverture": "/images/durif.jpg",
- "resume": "",
- "categorie": "contenu/categories/essais.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HX2DX7TX",
- "broche": "https://www.amazon.fr/dp/B0HX8G3QLG",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 4
+  "titre": "Et si Sylvain Durif avait raison ?",
+  "sous_titre": "Et si nous avions tort de rire ?",
+  "couverture": "/images/durif.jpg",
+  "resume": "Pour la plupart, Sylvain Durif est un personnage dont les déclarations prêtent à rire. Mais derrière les rires et les jugements, une question mérite d’être posée : avons-nous réellement pris le temps d’examiner ce qu’il raconte ?\n\nChrist cosmique, Grand Monarque, civilisations extraterrestres, mondes cachés, prophéties, sociétés secrètes, projet politique Elvita : chaque thème est examiné à part, pour distinguer ce qui relève des faits, des hypothèses, des croyances et de l’invérifiable.\n\nNi moquerie, ni adhésion aveugle : une enquête pour comprendre l’origine de ses affirmations, les croyances qui les entourent et les raisons pour lesquelles elles suscitent autant de scepticisme et de dérision.",
+  "categorie": "contenu/categories/essais.json",
+  "kindle": "https://www.amazon.fr/dp/B0HX2DX7TX",
+  "broche": "https://www.amazon.fr/dp/B0HX8G3QLG",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 4
 }
