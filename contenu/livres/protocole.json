@@ -1,14 +1,12 @@
 {
- "titre": "Le Protocole",
- "sous_titre": "À genoux, elle n’a jamais été aussi libre",
- "couverture": "/images/protocole.jpg",
- "resume": "",
- "categorie": "contenu/categories/romans.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HVKKBFQX",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": true,
- "ordre": 2
+  "titre": "Le Protocole",
+  "sous_titre": "À genoux, elle n’a jamais été aussi libre",
+  "couverture": "/images/protocole.jpg",
+  "resume": "Roman pour lecteurs adultes : contient des scènes de sexualité explicites.\n\nNe le regardez pas dans les yeux. Il saurait tout.\n\nInès a dit oui, du bout des lèvres, d’une voix qu’elle ne reconnaissait pas. Depuis, elle compte les heures qui la séparent de son prochain ordre. Victor ne hausse jamais la voix : il n’en a pas besoin.\n\nUn seul mot suffit à Inès pour tout arrêter. Et chaque fois, elle hésite à le dire.\n\nQui contrôle réellement qui ? Jusqu’où peut-on s’abandonner sans se perdre ?\n\nUn thriller psychologique érotique mêlant domination consentie, tension sensuelle, manipulation et mystère.",
+  "categorie": "contenu/categories/romans.json",
+  "kindle": "https://www.amazon.fr/dp/B0HVKKBFQX",
+  "liens_verifies": false,
+  "visible": true,
+  "avant": true,
+  "ordre": 2
 }
