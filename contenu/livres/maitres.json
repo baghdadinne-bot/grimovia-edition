@@ -1,14 +1,12 @@
 {
- "titre": "Les Maîtres de l’ombre",
- "sous_titre": "Pouvoir, manipulation, complots et domination des peuples",
- "couverture": "/images/maitres.jpg",
- "resume": "",
- "categorie": "contenu/categories/essais.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HN2ZFFXN",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": true,
- "ordre": 1
+  "titre": "Les Maîtres de l’ombre",
+  "sous_titre": "Pouvoir, manipulation, complots et domination des peuples",
+  "couverture": "/images/maitres.jpg",
+  "resume": "Qui détient réellement le pouvoir ? Ceux qui gouvernent au grand jour ou ceux qui influencent les décisions dans l’ombre ?\n\nLes Maîtres de l’ombre explore les mécanismes du pouvoir, de la manipulation, de la domination politique et du contrôle de l’information.\n\nUn ouvrage pour comprendre les rapports de force qui façonnent nos sociétés et questionner les apparences.",
+  "categorie": "contenu/categories/essais.json",
+  "kindle": "https://www.amazon.fr/dp/B0HN2ZFFXN",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": true,
+  "ordre": 1
 }
