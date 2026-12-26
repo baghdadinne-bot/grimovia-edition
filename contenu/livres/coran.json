@@ -1,14 +1,13 @@
 {
- "titre": "Les extraordinaires révélations scientifiques du Coran",
- "sous_titre": "Les vérités scientifiques annoncées dans le Coran bien avant leur découverte",
- "couverture": "/images/coran.jpg",
- "resume": "",
- "categorie": "contenu/categories/spiritualite.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HWW1D13D",
- "broche": "https://www.amazon.fr/dp/B0HWY27Z1N",
- "liens_verifies": false,
- "visible": true,
- "avant": true,
- "ordre": 3
+  "titre": "Les extraordinaires révélations scientifiques du Coran",
+  "sous_titre": "Les vérités scientifiques annoncées dans le Coran bien avant leur découverte",
+  "couverture": "/images/coran.jpg",
+  "resume": "Et si le Coran avait évoqué, il y a plus de quatorze siècles, des réalités du monde que la science moderne ne commencerait à explorer que bien plus tard ?\n\nLa création de l’univers, le développement embryonnaire, les profondeurs des océans, le rôle des montagnes, le cycle de l’eau, l’origine de la vie : chaque chapitre invite à explorer des versets coraniques, à comprendre leur signification et à examiner leurs correspondances avec les connaissances scientifiques contemporaines.\n\nUn voyage au croisement de la foi, de la connaissance et de la réflexion.",
+  "categorie": "contenu/categories/spiritualite.json",
+  "kindle": "https://www.amazon.fr/dp/B0HWW1D13D",
+  "broche": "https://www.amazon.fr/dp/B0HWY27Z1N",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": true,
+  "ordre": 3
 }
