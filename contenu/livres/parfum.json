@@ -1,14 +1,12 @@
 {
- "titre": "Le Parfum de l’adultère",
- "sous_titre": "Quand la fidélité succombe aux désirs",
- "couverture": "/images/parfum.jpg",
- "resume": "",
- "categorie": "contenu/categories/romans.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HTK9963D",
- "broche": "",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 7
+  "titre": "Le Parfum de l’adultère",
+  "sous_titre": "Quand la fidélité succombe aux désirs",
+  "couverture": "/images/parfum.jpg",
+  "resume": "Tout commence par un regard… et finit par détruire une vie entière.\n\nIl y a des rencontres que l’on oublie. Et d’autres qui réveillent des désirs que l’on aurait préféré ne jamais connaître.\n\nUn regard devient une obsession. Une attirance que Claire tente de combattre se transforme en une tentation de plus en plus difficile à repousser. Bientôt, les silences cachent des secrets et les rendez-vous deviennent clandestins.\n\nJusqu’où peut-on aller par désir ? Peut-on trahir quelqu’un sans finir par se trahir soi-même ?",
+  "categorie": "contenu/categories/romans.json",
+  "kindle": "https://www.amazon.fr/dp/B0HTK9963D",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 7
 }
