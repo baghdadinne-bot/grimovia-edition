@@ -1,0 +1,46 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: livres
+    label: Livres
+    type: collection
+    path: contenu/livres
+    format: json
+    filename: "{primary}.json"
+    view: {primary: titre, fields: [titre, visible]}
+    fields:
+      - {name: titre, label: Titre, type: string, required: true}
+      - {name: sous_titre, label: Sous-titre, type: string}
+      - {name: couverture, label: Couverture, type: image, required: true}
+      - {name: resume, label: Résumé, type: text}
+      - {name: categorie, label: Catégorie, type: reference, required: true, options: {collection: categories, label: "{fields.nom}", search: fields.nom}}
+      - {name: isbn, label: ISBN (facultatif), type: string}
+      - {name: kindle, label: Lien Amazon Kindle, type: string}
+      - {name: broche, label: Lien Amazon broché, type: string}
+      - {name: liens_verifies, label: J’ai vérifié les liens (affiche les boutons), type: boolean}
+      - {name: visible, label: Visible sur le site, type: boolean}
+      - {name: avant, label: Mis en avant sur l’accueil, type: boolean}
+      - {name: ordre, label: Ordre d’affichage, type: number}
+  - name: categories
+    label: Catégories
+    type: collection
+    path: contenu/categories
+    format: json
+    filename: "{primary}.json"
+    view: {primary: nom, fields: [nom]}
+    fields:
+      - {name: nom, label: Nom, type: string, required: true}
+      - {name: ordre, label: Ordre, type: number}
+  - name: reglages
+    label: Textes du site
+    type: file
+    path: contenu/reglages.json
+    format: json
+    fields:
+      - {name: url, label: Adresse du site, type: string}
+      - {name: email, label: E-mail officiel, type: string}
+      - {name: accroche, label: Phrase d’accroche, type: string}
+      - {name: biographie, label: Biographie, type: text}
+      - {name: edition, label: GRIMOVIA ÉDITION, type: text}
+      - {name: mentions, label: Mentions légales, type: text}
