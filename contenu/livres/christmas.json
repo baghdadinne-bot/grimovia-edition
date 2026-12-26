@@ -1,14 +1,12 @@
 {
- "titre": "Christmas Magic",
- "sous_titre": "My Christmas Coloring Book",
- "couverture": "/images/christmas.jpg",
- "resume": "",
- "categorie": "contenu/categories/jeunesse.json",
- "isbn": "",
- "kindle": "",
- "broche": "https://www.amazon.fr/dp/B0HVXBRZD7",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 10
+  "titre": "Christmas Magic",
+  "sous_titre": "My Christmas Coloring Book",
+  "couverture": "/images/christmas.jpg",
+  "resume": "Step Into a Snowy World of Christmas Fun!\n\nSanta, his reindeer, cheerful elves, cozy cottages and cuddly forest friends are all waiting for your colors! Christmas Magic is a coloring book for children ages 3 to 8, with a finished color model beside every picture to spark ideas.\n\nWhat's inside:\n\n- 30 large, clear pictures to color, from easy to detailed\n- 30 full-color models on the facing pages for inspiration\n- 5 bonus activities: a maze, spot the differences, connect the dots, hidden objects and a draw-your-own page, with answers\n- A blank page behind every picture to help protect the next one\n- Big 8.5 x 11 inch pages, printed on white paper\n\nPerfect for little artists at home, at school or on a rainy day, and a lovely Christmas gift.\n\nGrab your crayons and let the Christmas magic begin!",
+  "categorie": "contenu/categories/jeunesse.json",
+  "broche": "https://www.amazon.fr/dp/B0HVXBRZD7",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 10
 }
