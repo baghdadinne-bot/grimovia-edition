@@ -1,14 +1,13 @@
 {
- "titre": "Fausse alerte",
- "sous_titre": "Comprendre et en finir avec la peur de la peur (anxiété et crises de panique)",
- "couverture": "/images/alerte.jpg",
- "resume": "",
- "categorie": "contenu/categories/psychologie.json",
- "isbn": "",
- "kindle": "https://www.amazon.fr/dp/B0HVCW896Z",
- "broche": "https://www.amazon.fr/dp/B0HVK43YHF",
- "liens_verifies": false,
- "visible": true,
- "avant": false,
- "ordre": 9
+  "titre": "Fausse alerte",
+  "sous_titre": "Comprendre et en finir avec la peur de la peur (anxiété et crises de panique)",
+  "couverture": "/images/alerte.jpg",
+  "resume": "Ton cœur s'emballe, ton souffle devient court, tu es persuadé(e) qu'il se passe quelque chose de grave, et personne ne semble comprendre ce que tu ressens.\n\nSi cette situation te rappelle quelque chose, ce livre est fait pour toi.\n\nFAUSSE ALERTE t'explique, simplement et sans jargon inutile, ce qui se passe dans ton corps et dans ton esprit lors d'une crise de panique ou d'un pic d'anxiété : un système d'alarme qui peut se déclencher de manière disproportionnée, même en l'absence de danger immédiat.\n\nTu y découvriras :\n\n• Pourquoi la peur existe et comment le « détecteur de fumée » de ton cerveau peut devenir trop sensible.\n• Ce que ton corps fait réellement lorsqu'il a peur, sensation après sensation.\n• Comment naît la peur de la peur, et pourquoi la surveillance du corps, l'évitement et le besoin de réassurance peuvent entretenir l'anxiété.\n• Des outils concrets : le carnet des fausses alertes, l'examen des pensées, l'acceptation des sensations, la respiration et l'exposition progressive.\n• Un kit pratique pour traverser une montée d'anxiété et apprendre à aborder les rechutes sans repartir de zéro.\n• Quand et comment se faire aider : thérapie, médicaments et rôle de l'entourage.\n\nConstruit en quatre parties et 29 chapitres, ce livre propose 28 exercices pratiques, ainsi que des encadrés « L'essentiel » pour retenir les points importants. Il s'appuie sur les principes des thérapies cognitivo-comportementales (TCC), présentés dans un langage accessible.\n\nÀ lire à ton rythme, pour comprendre ce qui t'arrive, reprendre confiance et apprendre progressivement à ne plus avoir peur de ta propre peur.\n\nCe livre a un but d'information et d'accompagnement. Il ne remplace ni un avis médical, ni un diagnostic, ni un suivi psychologique ou psychiatrique.",
+  "categorie": "contenu/categories/psychologie.json",
+  "kindle": "https://www.amazon.fr/dp/B0HVCW896Z",
+  "broche": "https://www.amazon.fr/dp/B0HVK43YHF",
+  "liens_verifies": true,
+  "visible": true,
+  "avant": false,
+  "ordre": 9
 }
